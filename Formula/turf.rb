@@ -3,7 +3,7 @@ class Turf < Formula
   homepage "https://github.com/turfbuild/turf"
   # Pinned explicitly: Homebrew's URL version scanner mis-reads a plain vX.Y.Z
   # tag (grabs "64" from amd64/arm64), so set it here rather than rely on the URL.
-  version "1.6.0"
+  version "1.7.0"
   # The release archive is proprietary: the Turf Community Edition License 1.0
   # (https://turf.build/license/v1/, the archive's LICENSE), which has no SPDX id.
   # The turf CLI's own source is MPL-2.0. Releases 1.0 through 1.4 shipped under
@@ -17,23 +17,23 @@ class Turf < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/turfbuild/turf/releases/download/v1.6.0/turf_v1.6.0_darwin_arm64.tar.gz"
-      sha256 "2632f106451492290249da235829cd754d896e0eea72b36078c13d333a936d25"
+      url "https://github.com/turfbuild/turf/releases/download/v1.7.0/turf_v1.7.0_darwin_arm64.tar.gz"
+      sha256 "ce5e6820aa9a457745f4859b7b17f3d355acdbbdd81e01f768a50ae3b259d9c8"
     end
     on_intel do
-      url "https://github.com/turfbuild/turf/releases/download/v1.6.0/turf_v1.6.0_darwin_amd64.tar.gz"
-      sha256 "f64fef8dd12acdf83227c7fa65dd9d14f97ce7f15f27c57961244697b7a8a072"
+      url "https://github.com/turfbuild/turf/releases/download/v1.7.0/turf_v1.7.0_darwin_amd64.tar.gz"
+      sha256 "ec8ef62294718e77d7a0eb8758c773f0b2fd6d713f23dd6adaca6639b498f046"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/turfbuild/turf/releases/download/v1.6.0/turf_v1.6.0_linux_arm64.tar.gz"
-      sha256 "431210d3d0995ab0cc481753f7c6c81099b52f8a4fc97d8b4a7326886a444b1d"
+      url "https://github.com/turfbuild/turf/releases/download/v1.7.0/turf_v1.7.0_linux_arm64.tar.gz"
+      sha256 "7f3d50d68fe43492ad4b0687e0f87b26656f95d27dad3829538b086849a4c72e"
     end
     on_intel do
-      url "https://github.com/turfbuild/turf/releases/download/v1.6.0/turf_v1.6.0_linux_amd64.tar.gz"
-      sha256 "c2a143afadccbcae4bf6f8823a6aab32d8037ad8a889a62fb64085109ef7b2f2"
+      url "https://github.com/turfbuild/turf/releases/download/v1.7.0/turf_v1.7.0_linux_amd64.tar.gz"
+      sha256 "1864e994a5fd721715ddbb8cfbb2adc0dde91eeeda957f436eaf48901d05e52d"
     end
   end
 
